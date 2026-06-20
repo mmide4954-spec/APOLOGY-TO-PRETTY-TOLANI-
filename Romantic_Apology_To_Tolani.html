@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Tolani ❤️</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;
+overflow:hidden;
+font-family:Georgia,serif;
+background:linear-gradient(-45deg,#ff758c,#ff7eb3,#ffd3e0,#ffe8ef);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+}
+@keyframes bg{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+.card{
+width:min(90%,760px);
+background:rgba(255,255,255,.92);
+padding:40px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+animation:float 4s ease-in-out infinite;
+position:relative;
+z-index:2;
+}
+@keyframes float{
+50%{transform:translateY(-8px)}
+}
+h1{color:#d6336c;font-size:2.5em}
+p{font-size:1.15em;line-height:1.8;color:#444}
+.signature{font-size:1.4em;color:#d6336c;font-weight:bold}
+.heart{
+position:absolute;
+bottom:-40px;
+font-size:22px;
+animation:rise linear infinite;
+opacity:.8;
+}
+@keyframes rise{
+0%{transform:translateY(0) scale(.8);opacity:0}
+15%{opacity:1}
+100%{transform:translateY(-110vh) scale(1.4);opacity:0}
+}
+button{
+margin-top:20px;
+padding:14px 28px;
+border:none;
+border-radius:30px;
+background:#d6336c;
+color:#fff;
+font-size:1rem;
+cursor:pointer;
+}
+button:hover{transform:scale(1.05)}
+#msg{display:none;margin-top:20px;font-size:1.3rem;color:#c2185b;font-weight:bold}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h1>💖 Dear Tolani 💖</h1>
+
+<p>
+From the bottom of my heart, I want to say <strong>I'm truly sorry.</strong>
+Hurting you is something I deeply regret.
+</p>
+
+<p>
+I, <strong>Oluwafemi</strong>, promise that I will never do that again.
+You are precious to me, and if you give me another chance, I'll show you through my actions how much I value you.
+</p>
+
+<p>
+Every heartbeat reminds me how much I care about you. I hope this message brings a smile to your face and opens the door to forgiveness.
+</p>
+
+<button onclick="document.getElementById('msg').style.display='block'">
+❤️ Will You Forgive Me?
+</button>
+
+<div id="msg">
+🌹 Thank you for reading this, Tolani. I'll keep doing my best to earn your trust again. ❤️
+</div>
+
+<p class="signature">Forever hoping for your smile,<br>Oluwafemi ❤️</p>
+</div>
+
+<script>
+for(let i=0;i<50;i++){
+ let h=document.createElement("div");
+ h.className="heart";
+ h.innerHTML=["❤️","💖","💕","💗"][Math.floor(Math.random()*4)];
+ h.style.left=Math.random()*100+"vw";
+ h.style.animationDuration=(6+Math.random()*6)+"s";
+ h.style.animationDelay=(-Math.random()*8)+"s";
+ document.body.appendChild(h);
+}
+</script>
+
+</body>
+</html>
